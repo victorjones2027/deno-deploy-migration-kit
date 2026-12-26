@@ -1,0 +1,34 @@
+{
+  "name": "deno-deploy-migration-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 22 TypeScript offline auditor and Cloudflare Workers/D1/DO SQLite migration skeleton generator for Deno Deploy (April 2027 sunset).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "bin": {
+    "deno-cf-migrate": "./bin/deno-cf-migrate.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "audit:example": "node --experimental-strip-types bin/deno-cf-migrate.ts audit --input examples/sample-deno-app --format markdown",
+    "migrate:example": "node --experimental-strip-types bin/deno-cf-migrate.ts migrate --input examples/sample-deno-app --out out/example-migration"
+  },
+  "keywords": [
+    "deno",
+    "deno-deploy",
+    "deno-kv",
+    "cloudflare-workers",
+    "durable-objects",
+    "d1",
+    "migration",
+    "sunset-2027",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/victorjones2027/deno-deploy-migration-kit.git"
+  },
+  "author": "Victor Jones <victorjones2027@gmail.com>"
+}

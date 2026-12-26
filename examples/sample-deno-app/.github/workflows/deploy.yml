@@ -1,0 +1,13 @@
+name: Deploy to Deno Deploy
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/deployctl@v1
+        with:
+          project: ledger-bot
+          entrypoint: main.ts

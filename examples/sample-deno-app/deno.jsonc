@@ -1,0 +1,17 @@
+{
+  // Realistic Deno Deploy project configuration (JSONC)
+  "name": "@indie/ledger-bot",
+  "imports": {
+    "hono": "npm:hono@^4.6.0",
+    "@std/assert": "jsr:@std/assert@^1.0.8",
+    "sharp": "npm:sharp@^0.33.5"
+  },
+  "tasks": {
+    "start": "deno run --unstable-kv --unstable-cron --allow-all main.ts",
+    "deploy": "deployctl deploy --project=ledger-bot main.ts"
+  },
+  "deploy": {
+    "project": "ledger-bot",
+    "entrypoint": "main.ts"
+  }
+}
