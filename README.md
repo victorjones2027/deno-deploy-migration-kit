@@ -68,15 +68,13 @@ Estimated Fixed-Price PR Tier: $350-$400 (Stateful DO SQLite Atomic + Queues/Mem
 
 Want a clean, tested migration pull request landed well before **April 2027** without burning a week debugging `kv.atomic()` races or Wrangler bundling? I offer fixed-price, **100% async** migration PRs (zero video calls):
 
-| Scope | What You Get | Fixed Price | Checkout |
-| --- | --- | --- | --- |
-| **Production Setup Pack & Priority Support** | Deployment checklist, config review & same-day async Q&A | **$49** | [Pay via Creem →](https://www.creem.io/product/prod_wruZuMHHoLCgZgMmSAb58) |
-| **Done-For-You Migration Sprint (Async PR)** | Adapter wiring, tests & rollback runbook (72h) | **$149** | [Pay via Creem →](https://www.creem.io/product/prod_5aRRJnZCU4jIUqDwNRQKH) |
-| **Stateless / Cron Refactor** | `Deno.serve` + `Deno.cron` + top-level `Deno.env.get` -> `wrangler.toml` / `env` bindings + `wrangler-action` CI | **$250–$290** | Email invoice |
-| **Stateful KV -> D1 / DO SQLite** | `Deno.openKv()` + `kv.atomic()` ported to Durable Objects SQLite (`transactionSync()`) or D1 with concurrency tests & KV export/checksum script | **$300–$360** | Email invoice |
-| **Full Stateful + Queues / Heavy Deps** | Multi-key CAS + `kv.enqueue`/`listenQueue` -> Cloudflare Queues/Alarms + 128 MB bundle audit + cutover checklist PR | **$350–$400** | Email invoice |
+| Scope | What You Get | Fixed Price |
+| --- | --- | --- |
+| **Stateless / Cron Refactor** | `Deno.serve` + `Deno.cron` + top-level `Deno.env.get` -> `wrangler.toml` / `env` bindings + `wrangler-action` CI | **$250–$290** |
+| **Stateful KV -> D1 / DO SQLite** | `Deno.openKv()` + `kv.atomic()` ported to Durable Objects SQLite (`transactionSync()`) or D1 with concurrency tests & KV export/checksum script | **$300–$360** |
+| **Full Stateful + Queues / Heavy Deps** | Multi-key CAS + `kv.enqueue`/`listenQueue` -> Cloudflare Queues/Alarms + 128 MB bundle audit + cutover checklist PR | **$350–$400** |
 
-- **Payment:** Creem Instant Checkout (cards / Apple Pay / Google Pay), Payoneer, Upwork Direct Contracts, or PayPal Invoice.
+- **Payment:** Payoneer, Upwork Direct Contracts, or PayPal Invoice.
 - **Contact:** `victorjones2027@gmail.com`
 
 ## License
